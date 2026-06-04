@@ -4115,11 +4115,12 @@
         },
         "starlette": {
             "hashes": [
-                "sha256:0764ca97b097582558ecb498132ed0c7d942f233f365b86ba37770e026510659",
-                "sha256:7e8cee469a8ab2352911528110ce9088fdc6a37d9876926e73da7ce4aa4c7a46"
+                "sha256:512399c5f1de7fac99c88572212ded9ddeddef2fb32afa82d724000e88b38f4f",
+                "sha256:7c0e69b2ee1c848bd54669d908500117a3ee13de603a21427e5c6fc1adf98dcd"
             ],
-            "markers": "python_version >= '3.9'",
-            "version": "==0.48.0"
+            "index": "pypi",
+            "markers": "python_version >= '3.10'",
+            "version": "==1.0.1"
         },
         "sympy": {
             "hashes": [
