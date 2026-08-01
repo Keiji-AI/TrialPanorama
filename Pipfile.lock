@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "f462efea20257d91f4d7ac9298f4b224dc365f5b512e87211d367cad01731a10"
+            "sha256": "d5830e367c56ac569ee0175124a89b6aec9f975f206ce1250895f1c650d3c284"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -1927,12 +1927,12 @@
         },
         "nltk": {
             "hashes": [
-                "sha256:4fa26829c5b00715afe3061398a8989dc643b92ce7dd93fb4585a70930d168a1",
-                "sha256:87d127bd3de4bd89a4f81265e5fa59cb1b199b27440175370f7417d2bc7ae868"
+                "sha256:4fbac1d98203cbcd1b5d94a2877fb822300072d80604a5e7fae49d2c5f84e8c1",
+                "sha256:54ff84d4916d3ef127e8953bee0023f6a6b320b75d634a19e06ef056d3d244bf"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.8'",
-            "version": "==3.9.1"
+            "markers": "python_version >= '3.10'",
+            "version": "==3.10.0"
         },
         "notebook": {
             "hashes": [
